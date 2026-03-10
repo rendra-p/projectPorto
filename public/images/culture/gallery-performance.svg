@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Panggung pertunjukan budaya">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a3a52"/>
+      <stop offset="100%" stop-color="#c56b2f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g1)"/>
+  <rect y="430" width="800" height="170" fill="#122838"/>
+  <circle cx="220" cy="190" r="74" fill="#ffd089" fill-opacity="0.85"/>
+  <circle cx="600" cy="160" r="58" fill="#ffd089" fill-opacity="0.45"/>
+  <g fill="#f7e7c5">
+    <ellipse cx="370" cy="305" rx="42" ry="64"/>
+    <rect x="355" y="355" width="30" height="116" rx="12"/>
+    <path d="M322 368 Q370 330 420 368 L410 405 Q372 384 332 404 Z"/>
+    <rect x="325" y="392" width="16" height="90" rx="8" transform="rotate(23 333 435)"/>
+    <rect x="401" y="392" width="16" height="90" rx="8" transform="rotate(-25 409 435)"/>
+  </g>
+</svg>

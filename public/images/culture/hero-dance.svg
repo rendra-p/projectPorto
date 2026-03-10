@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Ilustrasi tarian budaya">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#132f44"/>
+      <stop offset="55%" stop-color="#315a72"/>
+      <stop offset="100%" stop-color="#d18d3d"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.78" cy="0.2" r="0.35">
+      <stop offset="0%" stop-color="#ffd07b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ffd07b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#sun)"/>
+  <path d="M0 690 Q220 620 420 690 T900 680 T1200 690 V900 H0Z" fill="#123247"/>
+  <path d="M0 750 Q240 700 520 760 T1200 760 V900 H0Z" fill="#0d2637"/>
+  <circle cx="620" cy="360" r="90" fill="#f9bc5c" fill-opacity="0.9"/>
+  <g fill="#fce3b8" fill-opacity="0.95">
+    <ellipse cx="420" cy="420" rx="52" ry="80"/>
+    <rect x="402" y="500" width="35" height="120" rx="16"/>
+    <path d="M358 505 Q420 455 478 504 L458 542 Q420 515 380 544 Z"/>
+    <rect x="362" y="535" width="22" height="95" rx="11" transform="rotate(24 373 582)"/>
+    <rect x="454" y="540" width="22" height="95" rx="11" transform="rotate(-22 465 588)"/>
+    <ellipse cx="420" cy="360" rx="34" ry="36"/>
+  </g>
+  <g fill="#ffde9e" fill-opacity="0.95">
+    <ellipse cx="800" cy="430" rx="48" ry="74"/>
+    <rect x="784" y="500" width="33" height="116" rx="16"/>
+    <path d="M748 510 Q800 470 848 512 L832 548 Q800 524 768 550 Z"/>
+    <rect x="742" y="540" width="20" height="95" rx="10" transform="rotate(18 752 588)"/>
+    <rect x="838" y="540" width="20" height="95" rx="10" transform="rotate(-18 848 588)"/>
+    <ellipse cx="800" cy="374" rx="31" ry="34"/>
+  </g>
+  <g stroke="#f9bc5c" stroke-width="4" fill="none" opacity="0.7">
+    <path d="M515 260 Q600 190 685 260"/>
+    <path d="M520 290 Q600 230 680 290"/>
+  </g>
+</svg>

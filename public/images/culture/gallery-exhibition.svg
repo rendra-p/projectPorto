@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Pameran kriya budaya">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2d7aa"/>
+      <stop offset="100%" stop-color="#d7a366"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g2)"/>
+  <rect y="420" width="800" height="180" fill="#7d4f2b"/>
+  <rect x="80" y="110" width="180" height="240" rx="10" fill="#fff1da"/>
+  <rect x="310" y="85" width="180" height="265" rx="10" fill="#fff1da"/>
+  <rect x="540" y="120" width="180" height="230" rx="10" fill="#fff1da"/>
+  <circle cx="170" cy="220" r="42" fill="#cb7c3f"/>
+  <path d="M340 260 L400 150 L460 260 Z" fill="#9a5f35"/>
+  <rect x="585" y="180" width="90" height="95" rx="20" fill="#b66c2d"/>
+  <circle cx="620" cy="325" r="22" fill="#d59a57"/>
+  <circle cx="392" cy="385" r="58" fill="#8f5433"/>
+</svg>
